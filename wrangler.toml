@@ -1,0 +1,29 @@
+name = "multisitecms"
+main = "dist/worker.js"
+compatibility_date = "2024-01-01"
+
+# Workers Assets binding
+[assets]
+directory = "./public"
+
+# KV Namespace for site configurations
+[[kv_namespaces]]
+binding = "SITE_CONFIG"
+id = "your-kv-namespace-id"
+preview_id = "your-preview-kv-namespace-id"
+
+# D1 Database for content storage
+[[d1_databases]]
+binding = "DB"
+database_name = "multisitecms"
+database_id = "your-database-id"
+preview_database_id = "your-preview-database-id"
+
+# R2 Bucket for uploaded assets
+[[r2_buckets]]
+binding = "ASSETS"
+bucket_name = "multisitecms-assets"
+preview_bucket_name = "multisitecms-assets-preview"
+
+[vars]
+ADMIN_PATH = "/admin"

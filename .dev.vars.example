@@ -1,0 +1,5 @@
+# Example environment variables for local development
+# Copy this file to .dev.vars and fill in your values
+
+# Optional: Add any secret keys or configuration here
+# ADMIN_PASSWORD=your-admin-password
